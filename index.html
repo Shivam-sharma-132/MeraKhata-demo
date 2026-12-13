@@ -128,7 +128,7 @@ function backup(){const a=document.createElement("a");a.href=URL.createObjectURL
 render();
 
 /* ===== TRIAL + ACTIVATION ===== */
-const TRIAL_DAYS=7;
+const TRIAL_DAYS=8;
 const SECRET="sharmaji ki badmasi";   // generator mein bhi yahi rakhna
 const CONTACT="918814848193";            // apna WhatsApp number (91 ke saath)
 function mkCode(id){let h=7;const t=id+SECRET;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))%1000003;return String(h%1000000).padStart(6,"0")}
