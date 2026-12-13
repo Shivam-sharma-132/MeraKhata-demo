@@ -130,7 +130,7 @@ render();
 /* ===== TRIAL + ACTIVATION ===== */
 const TRIAL_DAYS=7;
 const SECRET="sharmaji ki badmasi";   // generator mein bhi yahi rakhna
-const CONTACT="91XXXXXXXXXX";            // apna WhatsApp number (91 ke saath)
+const CONTACT="918814848193";            // apna WhatsApp number (91 ke saath)
 function mkCode(id){let h=7;const t=id+SECRET;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))%1000003;return String(h%1000000).padStart(6,"0")}
 let L={};try{L=JSON.parse(localStorage.getItem("khata_lic")||"{}")}catch(e){}
 if(!L.id){L={id:Math.random().toString(36).slice(2,8).toUpperCase(),start:Date.now(),on:false};try{localStorage.setItem("khata_lic",JSON.stringify(L))}catch(e){}}
